@@ -1,7 +1,7 @@
 {
   "date": "2026/12/02",
   "venue": "HV",
-  "scraped_at": "2026-12-01T10:29:40.110816Z",
+  "scraped_at": "2026-12-02T17:18:19.938049Z",
   "races": [
     {
       "race_no": "1",
@@ -303,11 +303,11 @@
         },
         {
           "horse_no": "8",
-          "horse_name": "醒先生",
-          "weight": "127",
-          "jockey": "潘頓",
-          "gate": "7",
-          "trainer": "姚本輝",
+          "horse_name": "醒先生(退出)",
+          "weight": "-",
+          "jockey": "-",
+          "gate": "-",
+          "trainer": "-",
           "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L448.gif"
         },
         {
@@ -966,11 +966,11 @@
         },
         {
           "horse_no": "5",
-          "horse_name": "快路",
-          "weight": "129",
-          "jockey": "奧爾民",
-          "gate": "2",
-          "trainer": "告東尼",
+          "horse_name": "快路(退出)",
+          "weight": "-",
+          "jockey": "-",
+          "gate": "-",
+          "trainer": "-",
           "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/H219.gif"
         },
         {
