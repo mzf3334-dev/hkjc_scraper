@@ -1,7 +1,7 @@
 {
-  "date": "2026/12/06",
-  "venue": "ST",
-  "scraped_at": "2026-12-06T03:04:46.539496Z",
+  "date": "2026/12/09",
+  "venue": "HV",
+  "scraped_at": "2026-12-07T03:07:08.946901Z",
   "races": [
     {
       "race_no": "1",
@@ -10,111 +10,111 @@
       "entries": [
         {
           "horse_no": "1",
-          "horse_name": "銀亮濠俠",
+          "horse_name": "領航多福",
           "weight": "135",
-          "jockey": "袁幸堯 (-7)",
-          "gate": "5",
-          "trainer": "徐雨石",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/J532.gif"
+          "jockey": "艾道拿",
+          "gate": "7",
+          "trainer": "鄭俊偉",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L201.gif"
         },
         {
           "horse_no": "2",
-          "horse_name": "前衛火影",
-          "weight": "133",
-          "jockey": "黎應揚",
-          "gate": "2",
-          "trainer": "丁冠豪",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K103.gif"
+          "horse_name": "勝利君子",
+          "weight": "135",
+          "jockey": "莫雷拉",
+          "gate": "1",
+          "trainer": "方嘉柏",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L061.gif"
         },
         {
           "horse_no": "3",
-          "horse_name": "暴風一族",
-          "weight": "131",
-          "jockey": "田泰安",
-          "gate": "10",
-          "trainer": "桂福特",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K104.gif"
+          "horse_name": "有盈勇士",
+          "weight": "135",
+          "jockey": "麥道朗",
+          "gate": "9",
+          "trainer": "沈集成",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K271.gif"
         },
         {
           "horse_no": "4",
-          "horse_name": "安定神駒",
-          "weight": "131",
-          "jockey": "周俊樂 (-2)",
-          "gate": "3",
+          "horse_name": "源好運",
+          "weight": "135",
+          "jockey": "巴度",
+          "gate": "8",
           "trainer": "廖康銘",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L059.gif"
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K389.gif"
         },
         {
           "horse_no": "5",
-          "horse_name": "大浪園田",
-          "weight": "131",
-          "jockey": "梁家俊",
-          "gate": "11",
-          "trainer": "鄭俊偉",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K209.gif"
+          "horse_name": "一路精彩",
+          "weight": "132",
+          "jockey": "何澤堯",
+          "gate": "5",
+          "trainer": "呂健威",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K354.gif"
         },
         {
           "horse_no": "6",
-          "horse_name": "勇者無敵",
-          "weight": "128",
-          "jockey": "紀仁安",
-          "gate": "4",
-          "trainer": "韋達",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K217.gif"
+          "horse_name": "智勝攻略",
+          "weight": "131",
+          "jockey": "麥文堅",
+          "gate": "11",
+          "trainer": "黎昭昇",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/H197.gif"
         },
         {
           "horse_no": "7",
-          "horse_name": "爆熱",
-          "weight": "127",
-          "jockey": "艾兆禮",
-          "gate": "12",
-          "trainer": "告東尼",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/G368.gif"
+          "horse_name": "海鑽石",
+          "weight": "130",
+          "jockey": "黎應揚",
+          "gate": "4",
+          "trainer": "伍鵬志",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L072.gif"
         },
         {
           "horse_no": "8",
-          "horse_name": "勝在當下",
+          "horse_name": "神異金剛",
           "weight": "127",
-          "jockey": "杜苑欣",
-          "gate": "7",
-          "trainer": "羅富全",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K532.gif"
+          "jockey": "周俊樂 (-2)",
+          "gate": "3",
+          "trainer": "葉楚航",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K109.gif"
         },
         {
           "horse_no": "9",
-          "horse_name": "多彩多姿",
+          "horse_name": "雙子美麗",
           "weight": "126",
-          "jockey": "奧爾民",
-          "gate": "1",
-          "trainer": "蘇偉賢",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/J312.gif"
+          "jockey": "艾兆禮",
+          "gate": "10",
+          "trainer": "告東尼",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L129.gif"
         },
         {
           "horse_no": "10",
-          "horse_name": "猛將兄",
-          "weight": "126",
-          "jockey": "金誠剛",
-          "gate": "9",
-          "trainer": "黎昭昇",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K089.gif"
+          "horse_name": "歷險大將",
+          "weight": "124",
+          "jockey": "奧爾民",
+          "gate": "6",
+          "trainer": "徐雨石",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/J344.gif"
         },
         {
           "horse_no": "11",
-          "horse_name": "幸運福星",
-          "weight": "125",
-          "jockey": "巴度",
-          "gate": "6",
-          "trainer": "巫偉傑",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K073.gif"
+          "horse_name": "果然僥倖",
+          "weight": "123",
+          "jockey": "巴米高",
+          "gate": "2",
+          "trainer": "蘇偉賢",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/H252.gif"
         },
         {
           "horse_no": "12",
-          "horse_name": "不勞而獲",
-          "weight": "117",
-          "jockey": "楊明綸",
-          "gate": "8",
-          "trainer": "葉楚航",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K377.gif"
+          "horse_name": "美神來",
+          "weight": "118",
+          "jockey": "潘明輝",
+          "gate": "12",
+          "trainer": "羅富全",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/J174.gif"
         }
       ]
     },
@@ -125,129 +125,111 @@
       "entries": [
         {
           "horse_no": "1",
-          "horse_name": "顏色的顏",
+          "horse_name": "有財有勢",
           "weight": "135",
-          "jockey": "霍宏聲",
-          "gate": "1",
-          "trainer": "韋達",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L054.gif"
+          "jockey": "艾兆禮",
+          "gate": "7",
+          "trainer": "蔡約翰",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/H037.gif"
         },
         {
           "horse_no": "2",
-          "horse_name": "保羅輝煌",
+          "horse_name": "龍虎精神",
           "weight": "135",
-          "jockey": "袁幸堯 (-7)",
-          "gate": "11",
+          "jockey": "周俊樂 (-2)",
+          "gate": "6",
           "trainer": "羅富全",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K524.gif"
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L116.gif"
         },
         {
           "horse_no": "3",
-          "horse_name": "光輝歲月",
-          "weight": "135",
-          "jockey": "周俊樂 (-2)",
-          "gate": "8",
-          "trainer": "游達榮",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/J508.gif"
+          "horse_name": "丞匡掠影",
+          "weight": "133",
+          "jockey": "紀仁安",
+          "gate": "12",
+          "trainer": "徐雨石",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L168.gif"
         },
         {
           "horse_no": "4",
-          "horse_name": "我最好",
-          "weight": "135",
-          "jockey": "何澤堯",
-          "gate": "7",
-          "trainer": "伍鵬志",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K502.gif"
+          "horse_name": "鬥志波",
+          "weight": "128",
+          "jockey": "霍宏聲",
+          "gate": "11",
+          "trainer": "巫偉傑",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K096.gif"
         },
         {
           "horse_no": "5",
-          "horse_name": "翠湖烈風",
-          "weight": "133",
+          "horse_name": "八仟財陞",
+          "weight": "127",
           "jockey": "奧爾民",
-          "gate": "14",
+          "gate": "8",
           "trainer": "賀賢",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/J288.gif"
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/J442.gif"
         },
         {
           "horse_no": "6",
-          "horse_name": "籐王駒",
-          "weight": "133",
-          "jockey": "潘明輝",
-          "gate": "12",
-          "trainer": "文家良",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K143.gif"
+          "horse_name": "你是我的",
+          "weight": "127",
+          "jockey": "希威森",
+          "gate": "1",
+          "trainer": "游達榮",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L416.gif"
         },
         {
           "horse_no": "7",
-          "horse_name": "神駒馬靈",
-          "weight": "128",
-          "jockey": "梁家俊",
-          "gate": "9",
-          "trainer": "甘敏斯",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/J162.gif"
+          "horse_name": "有情有義",
+          "weight": "125",
+          "jockey": "莫雷拉",
+          "gate": "2",
+          "trainer": "方嘉柏",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K416.gif"
         },
         {
           "horse_no": "8",
-          "horse_name": "堅多福",
-          "weight": "127",
-          "jockey": "麥文堅",
-          "gate": "10",
-          "trainer": "方嘉柏",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K306.gif"
+          "horse_name": "頑童",
+          "weight": "123",
+          "jockey": "楊明綸",
+          "gate": "3",
+          "trainer": "鄭俊偉",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L144.gif"
         },
         {
           "horse_no": "9",
-          "horse_name": "觀萬物",
-          "weight": "127",
-          "jockey": "艾道拿",
-          "gate": "2",
-          "trainer": "巫偉傑",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K101.gif"
+          "horse_name": "龍文正道",
+          "weight": "123",
+          "jockey": "巴米高",
+          "gate": "4",
+          "trainer": "黎昭昇",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L415.gif"
         },
         {
           "horse_no": "10",
-          "horse_name": "巴閉佬",
-          "weight": "121",
-          "jockey": "艾兆禮",
-          "gate": "4",
-          "trainer": "呂健威",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K323.gif"
+          "horse_name": "飛躍星伴",
+          "weight": "122",
+          "jockey": "班德禮",
+          "gate": "9",
+          "trainer": "大衛希斯",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L189.gif"
         },
         {
           "horse_no": "11",
-          "horse_name": "東方魅影",
-          "weight": "119",
-          "jockey": "潘頓",
-          "gate": "3",
-          "trainer": "大衛希斯",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K028.gif"
+          "horse_name": "步風雷",
+          "weight": "121",
+          "jockey": "袁幸堯 (-7)",
+          "gate": "10",
+          "trainer": "伍鵬志",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/J452.gif"
         },
         {
           "horse_no": "12",
-          "horse_name": "知恩圖報",
-          "weight": "118",
-          "jockey": "金誠剛",
-          "gate": "13",
-          "trainer": "鄭俊偉",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K166.gif"
-        },
-        {
-          "horse_no": "13",
-          "horse_name": "怪獸叉燒",
-          "weight": "118",
-          "jockey": "蔡明紹",
-          "gate": "6",
-          "trainer": "丁冠豪",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K415.gif"
-        },
-        {
-          "horse_no": "14",
-          "horse_name": "上市魅力",
-          "weight": "115",
+          "horse_name": "銀騎士",
+          "weight": "119",
           "jockey": "杜苑欣",
           "gate": "5",
-          "trainer": "蘇偉賢",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/H196.gif"
+          "trainer": "韋達",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L236.gif"
         }
       ]
     },
@@ -258,1130 +240,341 @@
       "entries": [
         {
           "horse_no": "1",
-          "horse_name": "八玲瓏",
-          "weight": "134",
-          "jockey": "艾兆禮",
-          "gate": "8",
-          "trainer": "蔡約翰",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L443.gif"
-        },
-        {
-          "horse_no": "2",
-          "horse_name": "晨曦鳳凰",
-          "weight": "130",
-          "jockey": "何澤堯",
-          "gate": "6",
-          "trainer": "伍鵬志",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L452.gif"
-        },
-        {
-          "horse_no": "3",
-          "horse_name": "時尚風靡",
-          "weight": "129",
-          "jockey": "周俊樂 (-2)",
-          "gate": "5",
-          "trainer": "羅富全",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/M019.gif"
-        },
-        {
-          "horse_no": "4",
-          "horse_name": "奮鬥車王",
-          "weight": "129",
-          "jockey": "黎應揚",
-          "gate": "2",
-          "trainer": "黎昭昇",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L535.gif"
-        },
-        {
-          "horse_no": "5",
-          "horse_name": "熊啤啤",
-          "weight": "129",
-          "jockey": "奧爾民",
-          "gate": "9",
-          "trainer": "蘇偉賢",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L451.gif"
-        },
-        {
-          "horse_no": "6",
-          "horse_name": "王者無雙",
-          "weight": "129",
-          "jockey": "麥文堅",
-          "gate": "11",
-          "trainer": "文家良",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L456.gif"
-        },
-        {
-          "horse_no": "7",
-          "horse_name": "極歡欣",
-          "weight": "128",
-          "jockey": "霍宏聲",
-          "gate": "3",
-          "trainer": "廖康銘",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L345.gif"
-        },
-        {
-          "horse_no": "8",
-          "horse_name": "烈進駒",
-          "weight": "127",
-          "jockey": "紀仁安",
-          "gate": "12",
-          "trainer": "呂健威",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L278.gif"
-        },
-        {
-          "horse_no": "9",
-          "horse_name": "乾坤圈",
-          "weight": "124",
-          "jockey": "巫顯東 (-2)",
-          "gate": "1",
-          "trainer": "鄭俊偉",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L385.gif"
-        },
-        {
-          "horse_no": "10",
-          "horse_name": "傳承精神",
-          "weight": "123",
-          "jockey": "艾道拿",
-          "gate": "4",
-          "trainer": "姚本輝",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L156.gif"
-        },
-        {
-          "horse_no": "11",
-          "horse_name": "升升雙息",
-          "weight": "121",
-          "jockey": "潘明輝",
-          "gate": "7",
-          "trainer": "沈集成",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L291.gif"
-        },
-        {
-          "horse_no": "12",
-          "horse_name": "利不可擋",
-          "weight": "120",
-          "jockey": "希威森",
-          "gate": "10",
-          "trainer": "韋達",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/J458.gif"
-        }
-      ]
-    },
-    {
-      "race_no": "4",
-      "distance": "1200米",
-      "going": "",
-      "entries": [
-        {
-          "horse_no": "1",
-          "horse_name": "穿甲戰鷹",
+          "horse_name": "蓮冠皇",
           "weight": "135",
-          "jockey": "梁家俊",
-          "gate": "4",
-          "trainer": "廖康銘",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/J039.gif"
-        },
-        {
-          "horse_no": "2",
-          "horse_name": "伶俐驫駒",
-          "weight": "133",
-          "jockey": "田泰安",
-          "gate": "3",
-          "trainer": "桂福特",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/H108.gif"
-        },
-        {
-          "horse_no": "3",
-          "horse_name": "高度評價",
-          "weight": "130",
-          "jockey": "黎應揚",
-          "gate": "11",
-          "trainer": "巫偉傑",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L316.gif"
-        },
-        {
-          "horse_no": "4",
-          "horse_name": "飛來閃耀",
-          "weight": "130",
           "jockey": "潘頓",
-          "gate": "5",
-          "trainer": "賀賢",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K175.gif"
-        },
-        {
-          "horse_no": "5",
-          "horse_name": "威武凱旋",
-          "weight": "127",
-          "jockey": "巴度",
-          "gate": "7",
-          "trainer": "甘敏斯",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/M045.gif"
-        },
-        {
-          "horse_no": "6",
-          "horse_name": "星系之錶",
-          "weight": "127",
-          "jockey": "麥文堅",
-          "gate": "12",
-          "trainer": "文家良",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L509.gif"
-        },
-        {
-          "horse_no": "7",
-          "horse_name": "贏得自然",
-          "weight": "126",
-          "jockey": "袁幸堯 (-7)",
-          "gate": "2",
-          "trainer": "葉楚航",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/J365.gif"
-        },
-        {
-          "horse_no": "8",
-          "horse_name": "浩然",
-          "weight": "126",
-          "jockey": "楊明綸",
-          "gate": "10",
-          "trainer": "丁冠豪",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L392.gif"
-        },
-        {
-          "horse_no": "9",
-          "horse_name": "顯勝高昇",
-          "weight": "126",
-          "jockey": "杜苑欣",
-          "gate": "9",
-          "trainer": "羅富全",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K409.gif"
-        },
-        {
-          "horse_no": "10",
-          "horse_name": "加州勇勝",
-          "weight": "122",
-          "jockey": "艾兆禮",
-          "gate": "8",
-          "trainer": "告東尼",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K364.gif"
-        },
-        {
-          "horse_no": "11",
-          "horse_name": "嘉應光彩",
-          "weight": "120",
-          "jockey": "潘明輝",
-          "gate": "6",
-          "trainer": "大衛希斯",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K134.gif"
-        },
-        {
-          "horse_no": "12",
-          "horse_name": "疾風財子",
-          "weight": "119",
-          "jockey": "黃智弘 (-3)",
-          "gate": "1",
-          "trainer": "方嘉柏",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L091.gif"
-        }
-      ]
-    },
-    {
-      "race_no": "5",
-      "distance": "1400米",
-      "going": "",
-      "entries": [
-        {
-          "horse_no": "1",
-          "horse_name": "美麗大獎",
-          "weight": "135",
-          "jockey": "艾兆禮",
-          "gate": "13",
-          "trainer": "蔡約翰",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L326.gif"
+          "gate": "3",
+          "trainer": "廖康銘",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K186.gif"
         },
         {
           "horse_no": "2",
-          "horse_name": "我做到",
-          "weight": "134",
-          "jockey": "袁幸堯 (-7)",
-          "gate": "9",
-          "trainer": "伍鵬志",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/H381.gif"
-        },
-        {
-          "horse_no": "3",
-          "horse_name": "友贏威馳",
+          "horse_name": "駿毅快車",
           "weight": "131",
-          "jockey": "梁家俊",
-          "gate": "12",
-          "trainer": "甘敏斯",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L172.gif"
+          "jockey": "黎應揚",
+          "gate": "6",
+          "trainer": "姚本輝",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L397.gif"
+        },
+        {
+          "horse_no": "3",
+          "horse_name": "環球英雄",
+          "weight": "130",
+          "jockey": "麥文堅",
+          "gate": "10",
+          "trainer": "大衛希斯",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/J413.gif"
         },
         {
           "horse_no": "4",
-          "horse_name": "順天從人",
-          "weight": "127",
-          "jockey": "蔡明紹",
-          "gate": "7",
-          "trainer": "黎昭昇",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L288.gif"
+          "horse_name": "紅愛舍",
+          "weight": "129",
+          "jockey": "紀仁安",
+          "gate": "1",
+          "trainer": "韋達",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/H110.gif"
         },
         {
           "horse_no": "5",
-          "horse_name": "旺旺當道",
-          "weight": "127",
-          "jockey": "潘頓",
-          "gate": "10",
-          "trainer": "廖康銘",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L489.gif"
+          "horse_name": "鴻圖新星",
+          "weight": "129",
+          "jockey": "艾道拿",
+          "gate": "11",
+          "trainer": "蔡約翰",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/J323.gif"
         },
         {
           "horse_no": "6",
-          "horse_name": "奪寶奇兵",
-          "weight": "127",
-          "jockey": "黃智弘 (-3)",
+          "horse_name": "順善寶",
+          "weight": "129",
+          "jockey": "莫雷拉",
           "gate": "8",
           "trainer": "方嘉柏",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/M020.gif"
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K239.gif"
         },
         {
           "horse_no": "7",
-          "horse_name": "新力好",
-          "weight": "126",
-          "jockey": "田泰安",
-          "gate": "3",
-          "trainer": "蘇偉賢",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/J118.gif"
+          "horse_name": "凝聚美麗",
+          "weight": "128",
+          "jockey": "袁幸堯 (-7)",
+          "gate": "9",
+          "trainer": "甘敏斯",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/J299.gif"
         },
         {
           "horse_no": "8",
-          "horse_name": "文明福星",
-          "weight": "123",
-          "jockey": "班德禮",
-          "gate": "11",
-          "trainer": "丁冠豪",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/J315.gif"
+          "horse_name": "隨意門",
+          "weight": "127",
+          "jockey": "梁家俊",
+          "gate": "5",
+          "trainer": "巫偉傑",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L487.gif"
         },
         {
           "horse_no": "9",
-          "horse_name": "好運年",
-          "weight": "121",
-          "jockey": "周俊樂 (-2)",
-          "gate": "14",
-          "trainer": "葉楚航",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K443.gif"
+          "horse_name": "表廠傳奇",
+          "weight": "126",
+          "jockey": "奧爾民",
+          "gate": "2",
+          "trainer": "徐雨石",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L313.gif"
         },
         {
           "horse_no": "10",
-          "horse_name": "你知我寶",
-          "weight": "121",
-          "jockey": "杜苑欣",
-          "gate": "2",
-          "trainer": "姚本輝",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L132.gif"
+          "horse_name": "團結戰靈",
+          "weight": "118",
+          "jockey": "田泰安",
+          "gate": "4",
+          "trainer": "桂福特",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K132.gif"
         },
         {
           "horse_no": "11",
-          "horse_name": "綠茵明珠",
-          "weight": "120",
-          "jockey": "何澤堯",
-          "gate": "5",
-          "trainer": "呂健威",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K460.gif"
+          "horse_name": "經典多寶",
+          "weight": "116",
+          "jockey": "楊明綸",
+          "gate": "7",
+          "trainer": "蘇偉賢",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L212.gif"
         },
         {
           "horse_no": "12",
-          "horse_name": "士登",
-          "weight": "120",
-          "jockey": "巴度",
-          "gate": "4",
-          "trainer": "巫偉傑",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K358.gif"
-        },
-        {
-          "horse_no": "13",
-          "horse_name": "辣得爽利",
-          "weight": "120",
-          "jockey": "希威森",
-          "gate": "6",
-          "trainer": "游達榮",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L086.gif"
-        },
-        {
-          "horse_no": "14",
-          "horse_name": "唯美主義",
+          "horse_name": "快樂高球",
           "weight": "116",
-          "jockey": "黃寶妮 (-7)",
-          "gate": "1",
-          "trainer": "賀賢",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/H289.gif"
+          "jockey": "班德禮",
+          "gate": "12",
+          "trainer": "羅富全",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/J222.gif"
         }
       ]
     },
     {
       "race_no": "6",
-      "distance": "1000米",
-      "going": "",
-      "entries": [
-        {
-          "horse_no": "1",
-          "horse_name": "展高昇",
-          "weight": "135",
-          "jockey": "潘頓",
-          "gate": "14",
-          "trainer": "大衛希斯",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/M141.gif"
-        },
-        {
-          "horse_no": "2",
-          "horse_name": "威利金箭",
-          "weight": "134",
-          "jockey": "麥文堅",
-          "gate": "12",
-          "trainer": "方嘉柏",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L035.gif"
-        },
-        {
-          "horse_no": "3",
-          "horse_name": "俏眼光",
-          "weight": "134",
-          "jockey": "艾兆禮",
-          "gate": "4",
-          "trainer": "蔡約翰",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L003.gif"
-        },
-        {
-          "horse_no": "4",
-          "horse_name": "好評如潮",
-          "weight": "130",
-          "jockey": "梁家俊",
-          "gate": "6",
-          "trainer": "鄭俊偉",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L223.gif"
-        },
-        {
-          "horse_no": "5",
-          "horse_name": "手機錶勁",
-          "weight": "126",
-          "jockey": "黎應揚",
-          "gate": "5",
-          "trainer": "蘇偉賢",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L099.gif"
-        },
-        {
-          "horse_no": "6",
-          "horse_name": "火尖槍",
-          "weight": "126",
-          "jockey": "奧爾民",
-          "gate": "9",
-          "trainer": "賀賢",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L531.gif"
-        },
-        {
-          "horse_no": "7",
-          "horse_name": "會長之寶",
-          "weight": "125",
-          "jockey": "紀仁安",
-          "gate": "11",
-          "trainer": "韋達",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/J295.gif"
-        },
-        {
-          "horse_no": "8",
-          "horse_name": "睿明途嘉",
-          "weight": "122",
-          "jockey": "霍宏聲",
-          "gate": "8",
-          "trainer": "巫偉傑",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L407.gif"
-        },
-        {
-          "horse_no": "9",
-          "horse_name": "官金騏",
-          "weight": "119",
-          "jockey": "田泰安",
-          "gate": "3",
-          "trainer": "廖康銘",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K485.gif"
-        },
-        {
-          "horse_no": "10",
-          "horse_name": "青驄踏浪",
-          "weight": "119",
-          "jockey": "巴度",
-          "gate": "7",
-          "trainer": "甘敏斯",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/M140.gif"
-        },
-        {
-          "horse_no": "11",
-          "horse_name": "綫路遠征",
-          "weight": "118",
-          "jockey": "潘明輝",
-          "gate": "10",
-          "trainer": "羅富全",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L549.gif"
-        },
-        {
-          "horse_no": "12",
-          "horse_name": "威力心得",
-          "weight": "118",
-          "jockey": "班德禮",
-          "gate": "1",
-          "trainer": "桂福特",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L476.gif"
-        },
-        {
-          "horse_no": "13",
-          "horse_name": "赤海",
-          "weight": "118",
-          "jockey": "杜苑欣",
-          "gate": "13",
-          "trainer": "黎昭昇",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L195.gif"
-        },
-        {
-          "horse_no": "14",
-          "horse_name": "正極",
-          "weight": "115",
-          "jockey": "巫顯東 (-2)",
-          "gate": "2",
-          "trainer": "沈集成",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K367.gif"
-        }
-      ]
-    },
-    {
-      "race_no": "7",
-      "distance": "1650米",
-      "going": "",
-      "entries": [
-        {
-          "horse_no": "1",
-          "horse_name": "綠色鐵蹄",
-          "weight": "135",
-          "jockey": "奧爾民",
-          "gate": "7",
-          "trainer": "賀賢",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L147.gif"
-        },
-        {
-          "horse_no": "2",
-          "horse_name": "量子力奇",
-          "weight": "134",
-          "jockey": "潘頓",
-          "gate": "2",
-          "trainer": "廖康銘",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L268.gif"
-        },
-        {
-          "horse_no": "3",
-          "horse_name": "本領非凡",
-          "weight": "133",
-          "jockey": "周俊樂 (-2)",
-          "gate": "12",
-          "trainer": "羅富全",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/J137.gif"
-        },
-        {
-          "horse_no": "4",
-          "horse_name": "精明選擇",
-          "weight": "133",
-          "jockey": "袁幸堯 (-7)",
-          "gate": "3",
-          "trainer": "伍鵬志",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/J146.gif"
-        },
-        {
-          "horse_no": "5",
-          "horse_name": "狀元聲價",
-          "weight": "133",
-          "jockey": "金誠剛",
-          "gate": "10",
-          "trainer": "甘敏斯",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L546.gif"
-        },
-        {
-          "horse_no": "6",
-          "horse_name": "不同世界",
-          "weight": "129",
-          "jockey": "何澤堯",
-          "gate": "5",
-          "trainer": "葉楚航",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K005.gif"
-        },
-        {
-          "horse_no": "7",
-          "horse_name": "超加加",
-          "weight": "125",
-          "jockey": "麥文堅",
-          "gate": "6",
-          "trainer": "姚本輝",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/J486.gif"
-        },
-        {
-          "horse_no": "8",
-          "horse_name": "宇宙威龍",
-          "weight": "125",
-          "jockey": "巫顯東 (-2)",
-          "gate": "9",
-          "trainer": "徐雨石",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L510.gif"
-        },
-        {
-          "horse_no": "9",
-          "horse_name": "喜駿昇星",
-          "weight": "124",
-          "jockey": "希威森",
-          "gate": "14",
-          "trainer": "桂福特",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L294.gif"
-        },
-        {
-          "horse_no": "10",
-          "horse_name": "風繼續吹",
-          "weight": "122",
-          "jockey": "楊明綸",
-          "gate": "4",
-          "trainer": "鄭俊偉",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/E471.gif"
-        },
-        {
-          "horse_no": "11",
-          "horse_name": "睿智多寶",
-          "weight": "122",
-          "jockey": "杜苑欣",
-          "gate": "8",
-          "trainer": "黎昭昇",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L044.gif"
-        },
-        {
-          "horse_no": "12",
-          "horse_name": "加州星馳",
-          "weight": "121",
-          "jockey": "艾道拿",
-          "gate": "1",
-          "trainer": "告東尼",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/J123.gif"
-        },
-        {
-          "horse_no": "13",
-          "horse_name": "孤風潛影",
-          "weight": "120",
-          "jockey": "潘明輝",
-          "gate": "11",
-          "trainer": "大衛希斯",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L186.gif"
-        },
-        {
-          "horse_no": "14",
-          "horse_name": "家傳之寶",
-          "weight": "117",
-          "jockey": "奧璇璧",
-          "gate": "13",
-          "trainer": "韋達",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K490.gif"
-        }
-      ]
-    },
-    {
-      "race_no": "8",
-      "distance": "1400米",
-      "going": "",
-      "entries": [
-        {
-          "horse_no": "1",
-          "horse_name": "八仟好運",
-          "weight": "135",
-          "jockey": "艾兆禮",
-          "gate": "13",
-          "trainer": "蔡約翰",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K582.gif"
-        },
-        {
-          "horse_no": "2",
-          "horse_name": "鵲橋飛昇",
-          "weight": "132",
-          "jockey": "奧爾民",
-          "gate": "9",
-          "trainer": "賀賢",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L244.gif"
-        },
-        {
-          "horse_no": "3",
-          "horse_name": "手機錶能",
-          "weight": "130",
-          "jockey": "麥文堅",
-          "gate": "5",
-          "trainer": "文家良",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L293.gif"
-        },
-        {
-          "horse_no": "4",
-          "horse_name": "貴族精英",
-          "weight": "127",
-          "jockey": "巴度",
-          "gate": "7",
-          "trainer": "羅富全",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L453.gif"
-        },
-        {
-          "horse_no": "5",
-          "horse_name": "洪才",
-          "weight": "127",
-          "jockey": "班德禮",
-          "gate": "4",
-          "trainer": "蘇偉賢",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K487.gif"
-        },
-        {
-          "horse_no": "6",
-          "horse_name": "機不可失",
-          "weight": "126",
-          "jockey": "何澤堯",
-          "gate": "6",
-          "trainer": "呂健威",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K417.gif"
-        },
-        {
-          "horse_no": "7",
-          "horse_name": "皇龍天將",
-          "weight": "125",
-          "jockey": "紀仁安",
-          "gate": "3",
-          "trainer": "姚本輝",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L198.gif"
-        },
-        {
-          "horse_no": "8",
-          "horse_name": "閃光燈",
-          "weight": "125",
-          "jockey": "梁家俊",
-          "gate": "10",
-          "trainer": "甘敏斯",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/J500.gif"
-        },
-        {
-          "horse_no": "9",
-          "horse_name": "自力更生",
-          "weight": "123",
-          "jockey": "希威森",
-          "gate": "8",
-          "trainer": "鄭俊偉",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/G209.gif"
-        },
-        {
-          "horse_no": "10",
-          "horse_name": "潮流勇駒",
-          "weight": "123",
-          "jockey": "艾道拿",
-          "gate": "11",
-          "trainer": "黎昭昇",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L209.gif"
-        },
-        {
-          "horse_no": "11",
-          "horse_name": "心中之星",
-          "weight": "122",
-          "jockey": "袁幸堯 (-7)",
-          "gate": "14",
-          "trainer": "伍鵬志",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L271.gif"
-        },
-        {
-          "horse_no": "12",
-          "horse_name": "將傲",
-          "weight": "120",
-          "jockey": "杜苑欣",
-          "gate": "1",
-          "trainer": "韋達",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L277.gif"
-        },
-        {
-          "horse_no": "13",
-          "horse_name": "幸福約定",
-          "weight": "117",
-          "jockey": "田泰安",
-          "gate": "12",
-          "trainer": "大衛希斯",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L266.gif"
-        },
-        {
-          "horse_no": "14",
-          "horse_name": "高明豐勝",
-          "weight": "116",
-          "jockey": "奧璇璧",
-          "gate": "2",
-          "trainer": "葉楚航",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L128.gif"
-        }
-      ]
-    },
-    {
-      "race_no": "9",
       "distance": "1200米",
       "going": "",
       "entries": [
         {
           "horse_no": "1",
-          "horse_name": "維港智能",
-          "weight": "135",
+          "horse_name": "騰龍四海",
+          "weight": "132",
           "jockey": "袁幸堯 (-7)",
-          "gate": "3",
-          "trainer": "伍鵬志",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/G404.gif"
+          "gate": "6",
+          "trainer": "黎昭昇",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/J317.gif"
         },
         {
           "horse_no": "2",
-          "horse_name": "興馳千里",
-          "weight": "132",
-          "jockey": "田泰安",
-          "gate": "10",
-          "trainer": "呂健威",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K533.gif"
+          "horse_name": "快樂神駒",
+          "weight": "130",
+          "jockey": "潘頓",
+          "gate": "4",
+          "trainer": "廖康銘",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L050.gif"
         },
         {
           "horse_no": "3",
-          "horse_name": "精英雄心",
+          "horse_name": "跨境駿馬",
           "weight": "130",
-          "jockey": "奧璇璧",
-          "gate": "11",
-          "trainer": "廖康銘",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/J136.gif"
+          "jockey": "田泰安",
+          "gate": "5",
+          "trainer": "蔡約翰",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L022.gif"
         },
         {
           "horse_no": "4",
-          "horse_name": "綠族無限",
-          "weight": "127",
+          "horse_name": "至合拍",
+          "weight": "130",
+          "jockey": "周俊樂 (-2)",
+          "gate": "7",
+          "trainer": "沈集成",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/J253.gif"
+        },
+        {
+          "horse_no": "5",
+          "horse_name": "美麗登場",
+          "weight": "128",
+          "jockey": "艾兆禮",
+          "gate": "11",
+          "trainer": "羅富全",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L260.gif"
+        },
+        {
+          "horse_no": "6",
+          "horse_name": "王者天下",
+          "weight": "128",
+          "jockey": "莫雷拉",
+          "gate": "3",
+          "trainer": "方嘉柏",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L366.gif"
+        },
+        {
+          "horse_no": "7",
+          "horse_name": "馬鳳凰",
+          "weight": "124",
+          "jockey": "霍宏聲",
+          "gate": "12",
+          "trainer": "游達榮",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/J516.gif"
+        },
+        {
+          "horse_no": "8",
+          "horse_name": "星光大道",
+          "weight": "124",
           "jockey": "奧爾民",
           "gate": "1",
-          "trainer": "桂福特",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/H338.gif"
+          "trainer": "韋達",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L194.gif"
         },
         {
-          "horse_no": "5",
-          "horse_name": "致力之城",
-          "weight": "124",
-          "jockey": "艾道拿",
-          "gate": "8",
-          "trainer": "大衛希斯",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L210.gif"
-        },
-        {
-          "horse_no": "6",
-          "horse_name": "友愛心得",
-          "weight": "123",
-          "jockey": "麥文堅",
-          "gate": "5",
-          "trainer": "大衛希斯",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/J537.gif"
-        },
-        {
-          "horse_no": "7",
-          "horse_name": "樂勝天下",
+          "horse_no": "9",
+          "horse_name": "牛精新星",
           "weight": "122",
           "jockey": "杜苑欣",
-          "gate": "7",
-          "trainer": "姚本輝",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/J540.gif"
-        },
-        {
-          "horse_no": "8",
-          "horse_name": "八駿巨昇",
-          "weight": "121",
-          "jockey": "蔡明紹",
           "gate": "9",
           "trainer": "告東尼",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/H092.gif"
-        },
-        {
-          "horse_no": "9",
-          "horse_name": "競駿輝煌",
-          "weight": "121",
-          "jockey": "艾兆禮",
-          "gate": "4",
-          "trainer": "蔡約翰",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/J195.gif"
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L200.gif"
         },
         {
           "horse_no": "10",
-          "horse_name": "華麗再勝",
-          "weight": "120",
-          "jockey": "黃寶妮 (-7)",
-          "gate": "6",
-          "trainer": "沈集成",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/J008.gif"
-        },
-        {
-          "horse_no": "11",
-          "horse_name": "觀眾之力",
-          "weight": "119",
+          "horse_name": "領袖勁力",
+          "weight": "122",
           "jockey": "巴度",
-          "gate": "2",
-          "trainer": "方嘉柏",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K107.gif"
-        }
-      ]
-    },
-    {
-      "race_no": "10",
-      "distance": "1650米",
-      "going": "",
-      "entries": [
-        {
-          "horse_no": "1",
-          "horse_name": "滿心星",
-          "weight": "131",
-          "jockey": "麥文堅",
-          "gate": "6",
-          "trainer": "方嘉柏",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K054.gif"
-        },
-        {
-          "horse_no": "2",
-          "horse_name": "專業大師",
-          "weight": "129",
-          "jockey": "艾道拿",
-          "gate": "13",
-          "trainer": "大衛希斯",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L506.gif"
-        },
-        {
-          "horse_no": "3",
-          "horse_name": "安泰",
-          "weight": "125",
-          "jockey": "黎應揚",
-          "gate": "14",
-          "trainer": "蔡約翰",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/H161.gif"
-        },
-        {
-          "horse_no": "4",
-          "horse_name": "三軍勇將",
-          "weight": "125",
-          "jockey": "黃智弘 (-3)",
-          "gate": "9",
-          "trainer": "方嘉柏",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/J360.gif"
-        },
-        {
-          "horse_no": "5",
-          "horse_name": "勁勇皇駒",
-          "weight": "124",
-          "jockey": "艾兆禮",
-          "gate": "8",
-          "trainer": "呂健威",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K157.gif"
-        },
-        {
-          "horse_no": "6",
-          "horse_name": "開心福駒",
-          "weight": "123",
-          "jockey": "潘頓",
-          "gate": "2",
-          "trainer": "桂福特",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L413.gif"
-        },
-        {
-          "horse_no": "7",
-          "horse_name": "開心宇宙",
-          "weight": "122",
-          "jockey": "梁家俊",
-          "gate": "1",
-          "trainer": "丁冠豪",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/J533.gif"
-        },
-        {
-          "horse_no": "8",
-          "horse_name": "正義波",
-          "weight": "122",
-          "jockey": "田泰安",
-          "gate": "11",
-          "trainer": "游達榮",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K473.gif"
-        },
-        {
-          "horse_no": "9",
-          "horse_name": "自動自覺",
-          "weight": "122",
-          "jockey": "杜苑欣",
-          "gate": "12",
-          "trainer": "羅富全",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K080.gif"
-        },
-        {
-          "horse_no": "10",
-          "horse_name": "晉登",
-          "weight": "121",
-          "jockey": "周俊樂 (-2)",
-          "gate": "4",
-          "trainer": "沈集成",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/M129.gif"
+          "gate": "10",
+          "trainer": "徐雨石",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L034.gif"
         },
         {
           "horse_no": "11",
-          "horse_name": "暴風之子",
-          "weight": "120",
-          "jockey": "黃寶妮 (-7)",
-          "gate": "3",
-          "trainer": "徐雨石",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K176.gif"
-        },
-        {
-          "horse_no": "12",
-          "horse_name": "哪吒",
-          "weight": "120",
-          "jockey": "潘明輝",
-          "gate": "5",
-          "trainer": "賀賢",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K494.gif"
-        },
-        {
-          "horse_no": "13",
-          "horse_name": "一馬當先",
-          "weight": "120",
-          "jockey": "巫顯東 (-2)",
-          "gate": "10",
-          "trainer": "大衛希斯",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L372.gif"
-        },
-        {
-          "horse_no": "14",
-          "horse_name": "奮鬥心",
-          "weight": "120",
-          "jockey": "奧璇璧",
-          "gate": "7",
-          "trainer": "伍鵬志",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/J267.gif"
-        }
-      ]
-    },
-    {
-      "race_no": "11",
-      "distance": "1400米",
-      "going": "",
-      "entries": [
-        {
-          "horse_no": "1",
-          "horse_name": "數一數二",
-          "weight": "133",
-          "jockey": "楊明綸",
-          "gate": "9",
-          "trainer": "徐雨石",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/M069.gif"
-        },
-        {
-          "horse_no": "2",
-          "horse_name": "領創優勢",
-          "weight": "130",
+          "horse_name": "昇龍戰駒",
+          "weight": "122",
           "jockey": "何澤堯",
           "gate": "2",
           "trainer": "伍鵬志",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/M039.gif"
-        },
-        {
-          "horse_no": "3",
-          "horse_name": "星月飛雲",
-          "weight": "128",
-          "jockey": "杜苑欣",
-          "gate": "1",
-          "trainer": "韋達",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K363.gif"
-        },
-        {
-          "horse_no": "4",
-          "horse_name": "包裝明將",
-          "weight": "128",
-          "jockey": "黎應揚",
-          "gate": "14",
-          "trainer": "姚本輝",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L013.gif"
-        },
-        {
-          "horse_no": "5",
-          "horse_name": "同心同樂",
-          "weight": "127",
-          "jockey": "麥文堅",
-          "gate": "8",
-          "trainer": "游達榮",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K081.gif"
-        },
-        {
-          "horse_no": "6",
-          "horse_name": "日光明照",
-          "weight": "127",
-          "jockey": "周俊樂 (-2)",
-          "gate": "3",
-          "trainer": "甘敏斯",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/M109.gif"
-        },
-        {
-          "horse_no": "7",
-          "horse_name": "大眾福星",
-          "weight": "126",
-          "jockey": "艾道拿",
-          "gate": "12",
-          "trainer": "羅富全",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K172.gif"
-        },
-        {
-          "horse_no": "8",
-          "horse_name": "潮州精神",
-          "weight": "125",
-          "jockey": "巴度",
-          "gate": "5",
-          "trainer": "文家良",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/H175.gif"
-        },
-        {
-          "horse_no": "9",
-          "horse_name": "傑出雷霆",
-          "weight": "123",
-          "jockey": "田泰安",
-          "gate": "6",
-          "trainer": "呂健威",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L121.gif"
-        },
-        {
-          "horse_no": "10",
-          "horse_name": "美麗力量",
-          "weight": "121",
-          "jockey": "潘頓",
-          "gate": "11",
-          "trainer": "告東尼",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/M055.gif"
-        },
-        {
-          "horse_no": "11",
-          "horse_name": "健康波",
-          "weight": "120",
-          "jockey": "蔡明紹",
-          "gate": "4",
-          "trainer": "巫偉傑",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L431.gif"
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L330.gif"
         },
         {
           "horse_no": "12",
-          "horse_name": "絲王之王",
-          "weight": "120",
-          "jockey": "艾兆禮",
-          "gate": "7",
-          "trainer": "蔡約翰",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L521.gif"
-        },
-        {
-          "horse_no": "13",
-          "horse_name": "手到快來",
+          "horse_name": "快樂共濟",
           "weight": "118",
           "jockey": "希威森",
-          "gate": "10",
-          "trainer": "桂福特",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L299.gif"
+          "gate": "8",
+          "trainer": "呂健威",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L049.gif"
+        }
+      ]
+    },
+    {
+      "race_no": "9",
+      "distance": "1800米",
+      "going": "",
+      "entries": [
+        {
+          "horse_no": "1",
+          "horse_name": "太陽勇士",
+          "weight": "135",
+          "jockey": "莫雅",
+          "gate": "4",
+          "trainer": "大衛希斯",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/J127.gif"
         },
         {
-          "horse_no": "14",
-          "horse_name": "川河煌駒",
+          "horse_no": "2",
+          "horse_name": "極光之子",
+          "weight": "126",
+          "jockey": "何澤堯",
+          "gate": "1",
+          "trainer": "伍鵬志",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L110.gif"
+        },
+        {
+          "horse_no": "3",
+          "horse_name": "一生好彩",
+          "weight": "120",
+          "jockey": "周俊樂 (-2)",
+          "gate": "8",
+          "trainer": "廖康銘",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K114.gif"
+        },
+        {
+          "horse_no": "4",
+          "horse_name": "幸運派彩",
+          "weight": "120",
+          "jockey": "巴度",
+          "gate": "3",
+          "trainer": "徐雨石",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K313.gif"
+        },
+        {
+          "horse_no": "5",
+          "horse_name": "天道鐵驥",
+          "weight": "119",
+          "jockey": "梁家俊",
+          "gate": "7",
+          "trainer": "甘敏斯",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/M071.gif"
+        },
+        {
+          "horse_no": "6",
+          "horse_name": "非惟僥倖",
+          "weight": "118",
+          "jockey": "艾兆禮",
+          "gate": "9",
+          "trainer": "姚本輝",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/J050.gif"
+        },
+        {
+          "horse_no": "7",
+          "horse_name": "加州動員",
+          "weight": "118",
+          "jockey": "杜苑欣",
+          "gate": "5",
+          "trainer": "告東尼",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/H418.gif"
+        },
+        {
+          "horse_no": "8",
+          "horse_name": "海上大軍",
+          "weight": "118",
+          "jockey": "楊明綸",
+          "gate": "12",
+          "trainer": "蔡約翰",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L187.gif"
+        },
+        {
+          "horse_no": "9",
+          "horse_name": "一定超",
           "weight": "117",
+          "jockey": "田泰安",
+          "gate": "6",
+          "trainer": "游達榮",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K298.gif"
+        },
+        {
+          "horse_no": "10",
+          "horse_name": "勇霸神駒",
+          "weight": "117",
+          "jockey": "潘明輝",
+          "gate": "11",
+          "trainer": "沈集成",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/M123.gif"
+        },
+        {
+          "horse_no": "11",
+          "horse_name": "將義",
+          "weight": "116",
           "jockey": "班德禮",
-          "gate": "13",
+          "gate": "2",
+          "trainer": "巫偉傑",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/J446.gif"
+        },
+        {
+          "horse_no": "12",
+          "horse_name": "川河靈駒",
+          "weight": "116",
+          "jockey": "蔡明紹",
+          "gate": "10",
           "trainer": "方嘉柏",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/L081.gif"
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/M062.gif"
         }
       ]
     }
