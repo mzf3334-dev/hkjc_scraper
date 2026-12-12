@@ -1,7 +1,7 @@
 {
   "date": "2026/12/13",
   "venue": "ST",
-  "scraped_at": "2026-12-11T11:27:10.244212Z",
+  "scraped_at": "2026-12-12T11:45:04.782219Z",
   "races": [
     {
       "race_no": "1",
@@ -492,7 +492,7 @@
           "horse_no": "10",
           "horse_name": "活生生",
           "weight": "122",
-          "jockey": "劉見龍",
+          "jockey": "麥道朗",
           "gate": "8",
           "trainer": "包紀耀",
           "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/M925.gif"
@@ -934,7 +934,7 @@
           "horse_no": "8",
           "horse_name": "港邊小區",
           "weight": "126",
-          "jockey": "劉見龍",
+          "jockey": "莫艾誠",
           "gate": "5",
           "trainer": "游孝廉",
           "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/K902.gif"
