@@ -1,7 +1,7 @@
 {
   "date": "2026/12/20",
   "venue": "ST",
-  "scraped_at": "2026-12-18T01:18:06.097794Z",
+  "scraped_at": "2026-12-19T01:04:15.527303Z",
   "races": [
     {
       "race_no": "1",
@@ -1171,12 +1171,12 @@
       "entries": [
         {
           "horse_no": "1",
-          "horse_name": "幸運有您",
-          "weight": "135",
-          "jockey": "霍宏聲",
+          "horse_name": "維港智能",
+          "weight": "134",
+          "jockey": "黃寶妮 (-7)",
           "gate": "11",
-          "trainer": "羅富全",
-          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/E356.gif"
+          "trainer": "伍鵬志",
+          "silk_url": "https://racing.hkjc.com/racing/content/Images/RaceColor/G404.gif"
         },
         {
           "horse_no": "2",
